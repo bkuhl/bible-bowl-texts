@@ -110,8 +110,7 @@ class Season
      * 
      * @return array Flattened memory verses:
      *               [
-     *                   ['book' => int, 'chapter' => int, 'verse' => int],
-     *                   ['book' => int, 'chapter' => int, 'verse' => int],
+     *                   ['book' => int, 'chapter' => int, 'verse' => '30-31', 'lead_in' => string, 'split_after_word' => int],
      *                   ...
      *               ]
      * 
@@ -126,12 +125,16 @@ class Season
         $flattened = [];
         foreach ($this->memoryVerses['books'] as $book => $bookData) {
             foreach ($bookData['chapters'] as $chapter => $chapterData) {
-                foreach ($chapterData['verses'] as $verse) {
-                    $flattened[] = [
-                        'book' => $book,
-                        'chapter' => $chapter,
-                        'verse' => $verse
-                    ];
+                // Legacy data lists verse numbers; current data keys metadata by verse key ("16", "3-4", "35,37").
+                if (array_is_list($chapterData['verses'])) {
+                    foreach ($chapterData['verses'] as $verse) {
+                        $flattened[] = ['book' => $book, 'chapter' => $chapter, 'verse' => $verse];
+                    }
+                    continue;
+                }
+
+                foreach ($chapterData['verses'] as $verseKey => $meta) {
+                    $flattened[] = ['book' => $book, 'chapter' => $chapter, 'verse' => (string) $verseKey] + $meta;
                 }
             }
         }
