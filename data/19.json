@@ -1,0 +1,345 @@
+{
+    "id": "19",
+    "name": "2027 Spring",
+    "program": "teen",
+    "text": {
+        "ranges": [
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 13
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 15,
+                    "verse": 17
+                }
+            },
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 15,
+                    "verse": 19
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 23
+                }
+            },
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 28
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 28,
+                    "verse": 31
+                }
+            }
+        ]
+    },
+    "blocks": {
+        "1": {
+            "ranges": [
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 13
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 15,
+                        "verse": 17
+                    }
+                },
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 15,
+                        "verse": 19
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 16
+                    }
+                }
+            ]
+        },
+        "2": {
+            "ranges": [
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 17
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 20
+                    }
+                }
+            ]
+        },
+        "3": {
+            "ranges": [
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 21
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 23
+                    }
+                },
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 28
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 28,
+                        "verse": 31
+                    }
+                }
+            ]
+        }
+    },
+    "memory_verses": {
+        "books": {
+            "44": {
+                "chapters": {
+                    "13": {
+                        "verses": {
+                            "22": {
+                                "lead_in": "after God gave them Saul as king",
+                                "split_after_word": 14
+                            },
+                            "25": {
+                                "lead_in": "after John proclaimed a baptism of repentance",
+                                "split_after_word": 20
+                            },
+                            "30-31": {
+                                "lead_in": "after they took Jesus down from the tree and put him in a tomb",
+                                "split_after_word": 13
+                            },
+                            "33": {
+                                "lead_in": "when God fulfilled his promise",
+                                "split_after_word": 12
+                            },
+                            "34": {
+                                "lead_in": "about decay",
+                                "split_after_word": 13
+                            },
+                            "38": {
+                                "lead_in": "what should be known because the one God raised up did not decay",
+                                "split_after_word": 10
+                            },
+                            "39": {
+                                "lead_in": "about being justified",
+                                "split_after_word": 7
+                            },
+                            "46": {
+                                "lead_in": "what Paul and Barnabas said was necessary",
+                                "split_after_word": 18
+                            },
+                            "47": {
+                                "lead_in": "about what the Lord commanded",
+                                "split_after_word": 18
+                            }
+                        }
+                    },
+                    "14": {
+                        "verses": {
+                            "15": {
+                                "lead_in": "what Barnabas and Paul were shouting",
+                                "split_after_word": 22
+                            },
+                            "22": {
+                                "lead_in": "when they returned to Lystra, to Iconium, and to Antioch",
+                                "split_after_word": 15
+                            }
+                        }
+                    },
+                    "15": {
+                        "verses": {
+                            "11": {
+                                "lead_in": "about Gentiles being saved",
+                                "split_after_word": 9
+                            },
+                            "20": {
+                                "lead_in": "about what the Gentiles should abstain from",
+                                "split_after_word": 14
+                            }
+                        }
+                    },
+                    "16": {
+                        "verses": {
+                            "25": {
+                                "lead_in": "what happened about midnight",
+                                "split_after_word": 12
+                            },
+                            "30-31": {
+                                "lead_in": "about what the jailer asked",
+                                "split_after_word": 14
+                            }
+                        }
+                    },
+                    "17": {
+                        "verses": {
+                            "3": {
+                                "lead_in": "when Paul reasoned with them from the Scriptures",
+                                "split_after_word": 17
+                            },
+                            "24": {
+                                "lead_in": "about shrines",
+                                "split_after_word": 10
+                            },
+                            "25": {
+                                "lead_in": "about human hands",
+                                "split_after_word": 12
+                            },
+                            "26": {
+                                "lead_in": "what God did from one man",
+                                "split_after_word": 14
+                            },
+                            "27": {
+                                "lead_in": "about why God set boundaries",
+                                "split_after_word": 18
+                            },
+                            "29": {
+                                "lead_in": "about the divine nature",
+                                "split_after_word": 20
+                            },
+                            "31": {
+                                "lead_in": "why God commands all people everywhere to repent",
+                                "split_after_word": 22
+                            }
+                        }
+                    },
+                    "18": {
+                        "verses": {
+                            "9-10": {
+                                "lead_in": "about what Paul should keep on doing",
+                                "split_after_word": 20
+                            }
+                        }
+                    },
+                    "19": {
+                        "verses": {
+                            "4-5": {
+                                "lead_in": "about John's baptism",
+                                "split_after_word": 28
+                            }
+                        }
+                    },
+                    "20": {
+                        "verses": {
+                            "20-21": {
+                                "lead_in": "what Paul did not hesitate to do",
+                                "split_after_word": 25
+                            },
+                            "24": {
+                                "lead_in": "what Paul considers his life",
+                                "split_after_word": 17
+                            },
+                            "28": {
+                                "lead_in": "what Paul said about being on guard",
+                                "split_after_word": 20
+                            },
+                            "29-30": {
+                                "lead_in": "what Paul knows will happen after his departure",
+                                "split_after_word": 17
+                            },
+                            "32": {
+                                "lead_in": "what Paul commits the Ephesian elders to",
+                                "split_after_word": 14
+                            },
+                            "35": {
+                                "lead_in": "what Paul told the Ephesian elders is necessary",
+                                "split_after_word": 18
+                            }
+                        }
+                    },
+                    "21": {
+                        "verses": {
+                            "13": {
+                                "lead_in": "when they plead with Paul not to go up to Jerusalem",
+                                "split_after_word": 12
+                            },
+                            "18-19": {
+                                "lead_in": "when Paul reported to James and the elders",
+                                "split_after_word": 16
+                            }
+                        }
+                    },
+                    "22": {
+                        "verses": {
+                            "6-7": {
+                                "lead_in": "what happened about noon",
+                                "split_after_word": 18
+                            },
+                            "8": {
+                                "lead_in": "about Paul answering the voice",
+                                "split_after_word": 6
+                            },
+                            "12-13": {
+                                "lead_in": "about Ananias",
+                                "split_after_word": 21
+                            },
+                            "14-15": {
+                                "lead_in": "what Ananias said to Saul",
+                                "split_after_word": 28
+                            },
+                            "16": {
+                                "lead_in": "what Ananias told Saul to do",
+                                "split_after_word": 11
+                            }
+                        }
+                    },
+                    "23": {
+                        "verses": {
+                            "1": {
+                                "lead_in": "what Paul first said to the Sanhedrin",
+                                "split_after_word": 8
+                            },
+                            "6": {
+                                "lead_in": "what Paul said about being a Pharisee",
+                                "split_after_word": 16
+                            },
+                            "11": {
+                                "lead_in": "when Paul was told to have courage",
+                                "split_after_word": 12
+                            }
+                        }
+                    },
+                    "28": {
+                        "verses": {
+                            "23": {
+                                "lead_in": "what happened at Paul's lodging",
+                                "split_after_word": 26
+                            },
+                            "26": {
+                                "lead_in": "what Paul said the Holy Spirit was right about",
+                                "split_after_word": 17
+                            },
+                            "27": {
+                                "lead_in": "about the hearts, ears, and eyes of these people",
+                                "split_after_word": 21
+                            },
+                            "28": {
+                                "lead_in": "about salvation and the Gentiles",
+                                "split_after_word": 12
+                            },
+                            "30-31": {
+                                "lead_in": "what Paul did in his own rented house",
+                                "split_after_word": 17
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -129,8 +129,7 @@ class SeasonFactory
      * @param string|null $program Program type (null for default, SeasonFactory::PROGRAM_BEGINNER for beginner)
      * @return array|null Flattened memory verses or null if season not found:
      *                   [
-     *                       ['book' => int, 'chapter' => int, 'verse' => int],
-     *                       ['book' => int, 'chapter' => int, 'verse' => int],
+     *                       ['book' => int, 'chapter' => int, 'verse' => '30-31', 'lead_in' => string, 'split_after_word' => int],
      *                       ...
      *                   ]
      * 

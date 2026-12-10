@@ -284,6 +284,21 @@ class SeasonFactoryTest extends TestCase
         $this->assertEquals(1, $verse1['verse']); // First verse is 16:1
     }
 
+    public function testGetMemoryVersesFlattenedKeepsVerseKeysAndMetadata(): void
+    {
+        $flattened = (new SeasonFactory(__DIR__ . '/../data'))->getMemoryVersesFlattened('19', SeasonFactory::PROGRAM_BEGINNER);
+
+        $this->assertCount(24, $flattened);
+        $this->assertSame(
+            ['book' => 44, 'chapter' => 16, 'verse' => '25', 'lead_in' => 'what happened about midnight', 'split_after_word' => 12],
+            $flattened[0]
+        );
+        $this->assertSame(
+            ['book' => 44, 'chapter' => 16, 'verse' => '30-31', 'lead_in' => 'about what the jailer asked', 'split_after_word' => 14],
+            $flattened[1]
+        );
+    }
+
     public function testGetMemoryVersesWithProgram(): void
     {
         // Test default program (null)

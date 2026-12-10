@@ -1,0 +1,267 @@
+{
+    "id": "19",
+    "name": "2027 Spring",
+    "program": "beginner",
+    "text": {
+        "ranges": [
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 16
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 18,
+                    "verse": 17
+                }
+            },
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 19,
+                    "verse": 11
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 19,
+                    "verse": 20
+                }
+            },
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 21,
+                    "verse": 15
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 21,
+                    "verse": 24
+                }
+            },
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 21,
+                    "verse": 26
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 23,
+                    "verse": 11
+                }
+            },
+            {
+                "start": {
+                    "book": 44,
+                    "chapter": 28
+                },
+                "end": {
+                    "book": 44,
+                    "chapter": 28,
+                    "verse": 16
+                }
+            }
+        ]
+    },
+    "blocks": {
+        "1": {
+            "ranges": [
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 16
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 18,
+                        "verse": 17
+                    }
+                },
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 19,
+                        "verse": 11
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 19,
+                        "verse": 20
+                    }
+                }
+            ]
+        },
+        "2": {
+            "ranges": [
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 21,
+                        "verse": 15
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 21,
+                        "verse": 24
+                    }
+                },
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 21,
+                        "verse": 26
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 23,
+                        "verse": 11
+                    }
+                },
+                {
+                    "start": {
+                        "book": 44,
+                        "chapter": 28
+                    },
+                    "end": {
+                        "book": 44,
+                        "chapter": 28,
+                        "verse": 16
+                    }
+                }
+            ]
+        }
+    },
+    "memory_verses": {
+        "books": {
+            "44": {
+                "chapters": {
+                    "16": {
+                        "verses": {
+                            "25": {
+                                "lead_in": "what happened about midnight",
+                                "split_after_word": 12
+                            },
+                            "30-31": {
+                                "lead_in": "about what the jailer asked",
+                                "split_after_word": 14
+                            }
+                        }
+                    },
+                    "17": {
+                        "verses": {
+                            "11": {
+                                "lead_in": "about Berea",
+                                "split_after_word": 12
+                            },
+                            "24": {
+                                "lead_in": "about shrines",
+                                "split_after_word": 10
+                            },
+                            "25": {
+                                "lead_in": "about human hands",
+                                "split_after_word": 12
+                            },
+                            "26": {
+                                "lead_in": "what God did from one man",
+                                "split_after_word": 14
+                            },
+                            "27": {
+                                "lead_in": "about why God set boundaries",
+                                "split_after_word": 18
+                            },
+                            "28": {
+                                "lead_in": "about poets",
+                                "split_after_word": 11
+                            },
+                            "29": {
+                                "lead_in": "about the divine nature",
+                                "split_after_word": 20
+                            },
+                            "30": {
+                                "lead_in": "about what God commands",
+                                "split_after_word": 7
+                            }
+                        }
+                    },
+                    "18": {
+                        "verses": {
+                            "9": {
+                                "lead_in": "about what Paul should keep on doing",
+                                "split_after_word": 12
+                            },
+                            "10": {
+                                "lead_in": "about why Paul should not be silent",
+                                "split_after_word": 17
+                            }
+                        }
+                    },
+                    "21": {
+                        "verses": {
+                            "18-19": {
+                                "lead_in": "when Paul reported to James and the elders",
+                                "split_after_word": 16
+                            }
+                        }
+                    },
+                    "22": {
+                        "verses": {
+                            "6": {
+                                "lead_in": "what happened about noon",
+                                "split_after_word": 7
+                            },
+                            "7": {
+                                "lead_in": "about what a voice said to Saul",
+                                "split_after_word": 12
+                            },
+                            "8": {
+                                "lead_in": "about Paul answering the voice",
+                                "split_after_word": 6
+                            },
+                            "9": {
+                                "lead_in": "about those with Saul on the road",
+                                "split_after_word": 9
+                            },
+                            "12-13": {
+                                "lead_in": "about Ananias",
+                                "split_after_word": 21
+                            },
+                            "14": {
+                                "lead_in": "what Ananias said to Saul",
+                                "split_after_word": 15
+                            },
+                            "16": {
+                                "lead_in": "what Ananias told Saul to do",
+                                "split_after_word": 11
+                            },
+                            "21": {
+                                "lead_in": "what the Lord said to Paul in the temple",
+                                "split_after_word": 10
+                            }
+                        }
+                    },
+                    "23": {
+                        "verses": {
+                            "1": {
+                                "lead_in": "what Paul first said to the Sanhedrin",
+                                "split_after_word": 8
+                            },
+                            "11": {
+                                "lead_in": "when Paul was told to have courage",
+                                "split_after_word": 12
+                            }
+                        }
+                    },
+                    "28": {
+                        "verses": {
+                            "2": {
+                                "lead_in": "about the local people",
+                                "split_after_word": 7
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

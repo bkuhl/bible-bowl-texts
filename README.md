@@ -215,6 +215,23 @@ The library generates efficient JSON files with the following structure:
 - **Direct Block Access**: Blocks are keyed by number (`"1"`, `"2"`, `"3"`) for O(1) lookup
 - **ScriptureRanges Compatible**: Uses the `BKuhl\ScriptureRanges` composer package for range building
 
+### Keep ranges compact
+
+Season files should be as small as the 4-space formatting allows. Write each contiguous span as a single range:
+
+- **Merge spans that run straight on.** Acts 16, 17 and 18:1-17 is one range, not three:
+
+  ```json
+  { "start": { "book": 44, "chapter": 16 }, "end": { "book": 44, "chapter": 18, "verse": 17 } }
+  ```
+
+- **Leave out verses that are implied.** Omit the start `verse` when it is 1, and the end `verse` when it is the chapter's last verse.
+- **Don't split a range for a skipped verse CSB doesn't have.** Acts 15:34 isn't in CSB, so 15:19-23 stays one range even though the season skips 15:34. Split only for verses that exist (e.g. 15:18).
+- **Exception: state the end verse when CSB omits a verse in that chapter.** `ScriptureRange::fromArray()` treats a missing end verse as the chapter's *verse count*, not its last verse number. Acts 28 has no 28:29, so it counts 30 verses; a range ending at chapter 28 must say `"verse": 31` or it stops at 28:30.
+- **Don't use `exclude`.** No season file uses it, and consumers may not support it, so split around a skipped verse instead.
+
+After editing ranges, resolve each one with `ScriptureRange::fromArray()` and check its start and end verses. Then check that memory verses fall inside their block's ranges.
+
 ## Programs
 
 ### Team Program
