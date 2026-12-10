@@ -18,7 +18,7 @@
     },
     "require-dev": {
         "phpunit/phpunit": "^10.0",
-        "bkuhl/bible-csb": "^1.2.6",
+        "bkuhl/bible-csb": "^1.0",
         "bkuhl/scripture-ranges": "^1.0"
     },
     "scripts": {
